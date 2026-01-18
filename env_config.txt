@@ -1,0 +1,20 @@
+# 1. 进入项目目录
+cd /home/ros2/Desktop/mujoco_for_ur
+
+# 2. 使用conda创建虚拟环境
+
+
+# 3. 激活虚拟环境
+
+# 4. 升级 pip（重要！）
+pip install --upgrade pip
+
+# 5. 安装兼容的依赖（关键！全部用 pip 装）
+#    我们选择更稳定的 NumPy 1.x 方案（避免 MuJoCo/ROS 兼容问题）
+pip install "numpy==1.26.4" \
+            "scipy==1.15.3" \
+            "matplotlib" \
+            "mujoco==3.4.0" \
+            "roboticstoolbox-python"
+            "opencv-contrib-python==4.12.0.88
+            "opencv-python==4.12.0.88
